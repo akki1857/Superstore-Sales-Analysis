@@ -1,11 +1,5 @@
 # 🛒 Superstore Sales Analysis
 
-### 📊 Business Intelligence | Data Analytics | Interactive Dashboards
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Alteryx-0078C0?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Alteryx-0078C0?style=for-the-badge\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \</p>
-
----
-
 ## 🎯 1. Project Overview
 
 **Superstore Sales Analysis – Business Intelligence & Data Visualization**
