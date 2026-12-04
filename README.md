@@ -78,8 +78,4 @@ The analysis supports data-driven decision-making by understanding sales trends,
 
 ---
 
-\<p align="center">
-&#x20; \<b>📊 Turning Raw Data into Meaningful Business Insights!\</b>
-&#x20; \<br/>
-&#x20; ⭐ If you find this project useful, consider giving it a star!
-\</p>
+⭐ If you find this project useful, consider giving it a star!
