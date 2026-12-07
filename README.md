@@ -78,8 +78,8 @@ The analysis supports data-driven decision-making by understanding sales trends,
 
 ---
 
-## Dashboard Preview - ![Tableau Dashboard Preview](https://github.com/akki1857/Superstore-Sales-Analysis/blob/main/Sales%20Dashboard.png)
+## Tableau Dashboard Preview - ![Dashboard Preview](https://github.com/akki1857/Superstore-Sales-Analysis/blob/main/Sales%20Dashboard.png)
 
-## Dashboard Preview - ![PowerBi Dashboard Preview](https://github.com/akki1857/Superstore-Sales-Analysis/blob/main/Sales%20Dashborad%20PBI.png)
+## PowerBi Dashboard Preview - ![Dashboard Preview](https://github.com/akki1857/Superstore-Sales-Analysis/blob/main/Sales%20Dashborad%20PBI.png)
 
 ⭐ If you find this project useful, consider giving it a star!
